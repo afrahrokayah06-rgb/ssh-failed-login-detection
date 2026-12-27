@@ -40,12 +40,12 @@ The tool analyses authentication logs, identifies repeated failed login attempts
 01-Failed-Login-Detection/
 ├── sample-logs/
 │   └── auth.log
-├── investigation/
+├── investigations/
 │   └── investigation-report.md
 ├── reports/
 │   └── security-alerts.txt
 ├── screenshots/
-├── detect_failed_logins.py
+├── detect-failed-logins.py
 └── README.md
 ```
 
